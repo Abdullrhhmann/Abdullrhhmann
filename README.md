@@ -1,24 +1,44 @@
-## Hi, I'm Abdulrahman 👋
+<p align="center">
+  <img src="assets/banner.svg" alt="Abdulrahman Mohamed, Software and AI Engineer" width="100%">
+</p>
 
-Software & AI Engineer at **Branspect** in Cairo, Egypt.
+<p align="center">
+  <a href="https://www.overasystem.com"><img src="https://img.shields.io/badge/Building-Overa-f0a457?style=flat-square&labelColor=17130f" alt="Building Overa"></a>
+  <img src="https://img.shields.io/badge/Merged_PRs-1200%2B-f0a457?style=flat-square&labelColor=17130f" alt="1200+ merged pull requests">
+  <img src="https://img.shields.io/badge/Based_in-Cairo-f0a457?style=flat-square&labelColor=17130f" alt="Based in Cairo">
+</p>
 
-I'm building **[Overa](https://www.overasystem.com)**, an HR and operations platform:
-time tracking, attendance, payroll, hiring, CRM and tasks. It's bilingual (Arabic / English, RTL),
-with AI features on top.
+### About
 
-### What I work with
+Software & AI Engineer at **Branspect**. I build **[Overa](https://github.com/Abdullrhhmann/overa-showcase)**,
+an HR and operations platform used every day by a real team: time tracking, attendance, payroll, hiring,
+CRM and tasks, in Arabic and English (full RTL), with AI features on top.
 
-- **Frontend:** React, Vite, Tailwind CSS, PWA
-- **Backend:** Python (Starlette), Node.js, MongoDB, PostgreSQL
-- **AI:** LLM apps, prompt engineering, evals, Claude & Gemini APIs
-- **Desktop & mobile:** Python desktop agents, Expo / React Native, Swift (learning)
-- **Ops:** Docker, GitHub Actions, Cloudflare, Linux VPS
+I work across the whole stack: React frontends, Python APIs, a Windows desktop agent, a mobile app,
+the CI that tests it all, and the LLM features and evals that sit on top.
+
+### Stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,vite,tailwind,py,nodejs,mongodb,postgres,docker,githubactions,cloudflare,linux,swift&perline=15" alt="React, Next.js, TypeScript, JavaScript, Vite, Tailwind, Python, Node.js, MongoDB, PostgreSQL, Docker, GitHub Actions, Cloudflare, Linux, Swift">
+</p>
+
+**AI:** LLM apps, prompt engineering, evals, Claude and Gemini APIs
 
 ### Selected work
 
-- **Overa**: HR, time tracking and operations suite, [overasystem.com](https://www.overasystem.com)
-- **[Beyound Store](https://github.com/Abdullrhhmann/Beyound-store)**: full-stack e-commerce store ([live](https://beyound-store.vercel.app))
-- **[Vote](https://github.com/Abdullrhhmann/vote)**: weighted panel scoring for an election ([live](https://vote-one-sigma.vercel.app))
-- **[STEP Digital landing](https://github.com/Abdullrhhmann/step-digital-landing)**: marketing landing page
+| Project | What it is |
+|---|---|
+| **[Overa](https://github.com/Abdullrhhmann/overa-showcase)** | HR, time-tracking and operations platform. [overasystem.com](https://www.overasystem.com) |
+| **[Beyound Store](https://github.com/Abdullrhhmann/Beyound-store)** | Full-stack e-commerce store, React and Node.js. [Live](https://beyound-store.vercel.app) |
+| **[Vote](https://github.com/Abdullrhhmann/vote)** | Weighted panel scoring for an election, with live standings. [Live](https://vote-one-sigma.vercel.app) |
+| **[STEP Digital](https://github.com/Abdullrhhmann/step-digital-landing)** | Animated Next.js landing page |
 
-Most of my day-to-day work lives in private company repositories.
+Most of my day-to-day code lives in private company repositories.
+
+### Contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Abdullrhhmann/Abdullrhhmann/output/snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/Abdullrhhmann/Abdullrhhmann/output/snake-light.svg" alt="Contribution graph being eaten by a snake" width="100%">
+</picture>
