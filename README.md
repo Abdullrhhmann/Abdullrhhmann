@@ -6,6 +6,7 @@
   <a href="https://www.overasystem.com"><img src="https://img.shields.io/badge/Building-Overa-f0a457?style=flat-square&labelColor=17130f" alt="Building Overa"></a>
   <img src="https://img.shields.io/badge/Merged_PRs-1200%2B-f0a457?style=flat-square&labelColor=17130f" alt="1200+ merged pull requests">
   <img src="https://img.shields.io/badge/Based_in-Cairo-f0a457?style=flat-square&labelColor=17130f" alt="Based in Cairo">
+  <a href="https://www.linkedin.com/in/abdullrhhmann"><img src="https://img.shields.io/badge/LinkedIn-abdullrhhmann-f0a457?style=flat-square&labelColor=17130f&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
 
 ### About
