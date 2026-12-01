@@ -17,6 +17,18 @@ CRM and tasks, in Arabic and English (full RTL), with AI features on top.
 I work across the whole stack: React frontends, Python APIs, a Windows desktop agent, a mobile app,
 the CI that tests it all, and the LLM features and evals that sit on top.
 
+<div dir="rtl" align="right">
+
+مهندس برمجيات وذكاء اصطناعي في **برانسبكت**. أعمل على تطوير **[أوفيرا](https://github.com/Abdullrhhmann/overa-showcase)**،
+وهي منصة للموارد البشرية والعمليات يعتمد عليها فريق فعلي في عمله اليومي: تتبّع الوقت، والحضور، والرواتب،
+والتوظيف، وإدارة العملاء، والمهام، باللغتين العربية والإنجليزية مع دعم كامل للكتابة من اليمين إلى اليسار،
+إلى جانب مزايا مبنية على الذكاء الاصطناعي.
+
+أعمل على المنتج بجميع طبقاته: واجهات React، وخدمات خلفية بلغة Python، وتطبيق سطح مكتب لنظام Windows،
+وتطبيق للهاتف، ومنظومة الاختبار والنشر الآلي، فضلًا عن مزايا النماذج اللغوية وتقييمها.
+
+</div>
+
 ### Stack
 
 <p>
