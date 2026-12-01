@@ -32,8 +32,6 @@ the CI that tests it all, and the LLM features and evals that sit on top.
 | **[Overa](https://github.com/Abdullrhhmann/overa-showcase)** | HR, time-tracking and operations platform. [overasystem.com](https://www.overasystem.com) |
 | **[Beyound Store](https://github.com/Abdullrhhmann/Beyound-store)** | Full-stack e-commerce store, React and Node.js. [Live](https://beyound-store.pages.dev) |
 | **[Vote](https://github.com/Abdullrhhmann/vote)** | Weighted panel scoring for an election, with live standings. [Live](https://vote-scoring.pages.dev) |
-| **[STEP Digital](https://github.com/Abdullrhhmann/step-digital-landing)** | Animated Next.js landing page. [Live](https://step-digital-landing.pages.dev) |
-
 Most of my day-to-day code lives in private company repositories.
 
 ### Contributions
