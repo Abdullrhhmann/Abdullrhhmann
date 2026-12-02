@@ -43,6 +43,7 @@ the CI that tests it all, and the LLM features and evals that sit on top.
 | | Project | What it is |
 |:-:|---|---|
 | <a href="https://github.com/Abdullrhhmann/overa-showcase"><img src="assets/logos/overa.png" width="56" alt="Overa logo"></a> | **[Overa](https://github.com/Abdullrhhmann/overa-showcase)** | HR, time-tracking and operations platform. [overasystem.com](https://www.overasystem.com) |
+| <a href="https://github.com/Abdullrhhmann/worktree-lens"><img src="assets/logos/lens.png" width="56" alt="worktree-lens logo"></a> | **[worktree-lens](https://github.com/Abdullrhhmann/worktree-lens)** | Claude Code plugin for running several agents on one repo: a worktree dashboard and git guards. Open source |
 | <a href="https://github.com/Abdullrhhmann/Beyound-store"><img src="assets/logos/beyound.png" width="56" alt="Beyound Store logo"></a> | **[Beyound Store](https://github.com/Abdullrhhmann/Beyound-store)** | Full-stack e-commerce store, React and Node.js. [Live](https://beyound-store.pages.dev) |
 | <a href="https://github.com/Abdullrhhmann/vote"><img src="assets/logos/vote.png" width="56" alt="Vote logo"></a> | **[Vote](https://github.com/Abdullrhhmann/vote)** | Weighted panel scoring for an election, with live standings. [Live](https://vote-scoring.pages.dev) |
 
