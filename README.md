@@ -1,18 +1,18 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Abdulrahman Mohamed, Software and AI Engineer" width="100%">
+  <img src="assets/header.png" alt="Abdulrahman Mohamed, Software and AI Engineer in Cairo" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://www.overasystem.com"><img src="https://img.shields.io/badge/Building-Overa-f0a457?style=flat-square&labelColor=17130f" alt="Building Overa"></a>
-  <img src="https://img.shields.io/badge/Merged_PRs-1200%2B-f0a457?style=flat-square&labelColor=17130f" alt="1200+ merged pull requests">
-  <img src="https://img.shields.io/badge/Based_in-Cairo-f0a457?style=flat-square&labelColor=17130f" alt="Based in Cairo">
-  <a href="https://www.linkedin.com/in/abdullrhhmann"><img src="https://img.shields.io/badge/LinkedIn-abdullrhhmann-f0a457?style=flat-square&labelColor=17130f&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.overasystem.com"><img src="https://img.shields.io/badge/Building-Overa-ff5436?style=flat-square&labelColor=111114" alt="Building Overa"></a>
+  <img src="https://img.shields.io/badge/Merged_PRs-1200%2B-ff5436?style=flat-square&labelColor=111114" alt="1200+ merged pull requests">
+  <img src="https://img.shields.io/badge/Based_in-Cairo-ff5436?style=flat-square&labelColor=111114" alt="Based in Cairo">
+  <a href="https://www.linkedin.com/in/abdullrhhmann"><img src="https://img.shields.io/badge/LinkedIn-abdullrhhmann-ff5436?style=flat-square&labelColor=111114&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
 
 ### About
 
 Software & AI Engineer at **Branspect**. I build **[Overa](https://github.com/Abdullrhhmann/overa-showcase)**,
-an HR and operations platform used every day by a real team: time tracking, attendance, payroll, hiring,
+an HR and operations platform that about 100 people use every working day: time tracking, attendance, payroll, hiring,
 CRM and tasks, in Arabic and English (full RTL), with AI features on top.
 
 I work across the whole stack: React frontends, Python APIs, a Windows desktop agent, a mobile app,
@@ -21,7 +21,7 @@ the CI that tests it all, and the LLM features and evals that sit on top.
 <div dir="rtl" align="right">
 
 مهندس برمجيات وذكاء اصطناعي في **برانسبكت**. أعمل على تطوير **[أوفيرا](https://github.com/Abdullrhhmann/overa-showcase)**،
-وهي منصة للموارد البشرية والعمليات يعتمد عليها فريق فعلي في عمله اليومي: تتبّع الوقت، والحضور، والرواتب،
+وهي منصة للموارد البشرية والعمليات يستخدمها نحو 100 شخص في كل يوم عمل: تتبّع الوقت، والحضور، والرواتب،
 والتوظيف، وإدارة العملاء، والمهام، باللغتين العربية والإنجليزية مع دعم كامل للكتابة من اليمين إلى اليسار،
 إلى جانب مزايا مبنية على الذكاء الاصطناعي.
 
