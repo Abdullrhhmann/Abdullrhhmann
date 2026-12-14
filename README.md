@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://www.overasystem.com"><img src="https://img.shields.io/badge/Building-Overa-ff5436?style=flat-square&labelColor=111114" alt="Building Overa"></a>
-  <img src="https://img.shields.io/badge/Merged_PRs-1200%2B-ff5436?style=flat-square&labelColor=111114" alt="1200+ merged pull requests">
+  <img src="https://img.shields.io/badge/Merged_PRs-1400%2B-ff5436?style=flat-square&labelColor=111114" alt="1400+ merged pull requests">
   <img src="https://img.shields.io/badge/Based_in-Cairo-ff5436?style=flat-square&labelColor=111114" alt="Based in Cairo">
   <a href="https://www.linkedin.com/in/abdullrhhmann"><img src="https://img.shields.io/badge/LinkedIn-abdullrhhmann-ff5436?style=flat-square&labelColor=111114&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
